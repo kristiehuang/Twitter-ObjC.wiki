@@ -1,29 +1,4 @@
-## Table of Contents
-  * [Views, View Controllers, and other Classes](#Views-View-Controllers-and-other-Classes)
-  * [MVP Milestone Progress Tracking](#mvp-milestones)
-
----
-#### Views, View Controllers, and other Classes
-* Views
-  * [list all views you will need]
-  - Event table view cell
-
-* View Controllers
-  - Splash -> Sign-in / Sign-up -> Home Timeline
-  - Home Timeline
-  - Home Timeline -> Detail view
-
-* Other Classes
-  * [list any other classes you will need]
-
-#### Data models
-* [list all Parse data models your app will need]
-
-[Back to top ^](#)
-
----
-
-### MVP Milestone Progress Tracking
+## MVP Milestone Progress Tracking
 
 #### Day 1, Monday
 * Set up User and Tweet models
