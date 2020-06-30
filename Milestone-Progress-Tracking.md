@@ -1,5 +1,3 @@
-## MVP Milestone Progress Tracking
-
 #### Day 1, Monday
 * Set up User and Tweet models
 * Set up API calls
