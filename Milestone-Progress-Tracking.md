@@ -17,6 +17,7 @@
   * UI updates (color change, number change)
   * POST request made (getting better at writing GET/POST/PUT calls & understanding completion blocks!)
   * Can unretweet and unlike
+* Set up tab bar navigation for user profile
 * User can Logout
 * Using Auto Layout, the Tweet cell should adjust its layout for iPhone 7/8, Plus and SE device sizes as well as accommodate device rotation.
 * User should display the relative timestamp for each tweet "8m", "7h"
