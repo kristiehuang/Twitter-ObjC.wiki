@@ -15,7 +15,7 @@
 #### Day 3, Wednesday
 * Favorite and retweet button
   * UI updates (color change, number change)
-  * POST request made
+  * POST request made (getting better at writing GET/POST/PUT calls & understanding completion blocks!)
   * Can unretweet and unlike
 * User can Logout
 * Using Auto Layout, the Tweet cell should adjust its layout for iPhone 7/8, Plus and SE device sizes as well as accommodate device rotation.
