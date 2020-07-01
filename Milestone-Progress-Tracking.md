@@ -21,9 +21,9 @@
 * User can Logout
   * Created new Settings VC
   * Logout button tapped method... Don't quite understand AppDelegate methods here
+* Using Auto Layout, the Tweet cell should adjust its layout for iPhone 7/8, Plus and SE device sizes as well as accommodate device rotation.
 
 #### Day 4, Thursday
-* Using Auto Layout, the Tweet cell should adjust its layout for iPhone 7/8, Plus and SE device sizes as well as accommodate device rotation.
 * User should display the relative timestamp for each tweet "8m", "7h"
 * Tweet Details Page: User can tap on a tweet to view it, with controls to retweet, favorite, and reply.
 * and extra stretch features!
