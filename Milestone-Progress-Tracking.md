@@ -14,6 +14,9 @@
 
 #### Day 3, Wednesday
 * Favorite and retweet button
+  * UI updates (color change, number change)
+  * POST request made
+  * Can unretweet and unlike
 * User can Logout
 * Using Auto Layout, the Tweet cell should adjust its layout for iPhone 7/8, Plus and SE device sizes as well as accommodate device rotation.
 * User should display the relative timestamp for each tweet "8m", "7h"
