@@ -27,5 +27,7 @@
 * User should display the relative timestamp for each tweet "8m", "7h"
 * Tweet Details Page: User can tap on a tweet to view it, with controls to retweet, favorite, and reply.
 * and extra stretch features!
+  * Add profile view (prof pic, follower count, bio, etc)
+  * Add functionality to limit characters in Tweet
 
 [Back to top ^](#)
